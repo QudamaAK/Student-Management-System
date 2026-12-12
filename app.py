@@ -23,7 +23,9 @@ def initialize_database():
                 course TEXT NOT NULL
             )
         """)
-
+@app.route("/health")
+def health():
+    return {"status": "healthy"}, 200
 
 @app.route("/")
 def index():
